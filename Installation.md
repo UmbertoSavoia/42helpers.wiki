@@ -10,4 +10,4 @@ curl -fsSL https://raw.githubusercontent.com/UmbertoSavoia/42helpers/main/tools/
 source ~/.zshrc
 ```
 
-3. You can now run any of the included helpers. You could try running `42help`.
+3. You can now run any of the included helpers. If you don't know where to start, run `42help`.
